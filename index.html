@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>アプリご利用方法と注意事項</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 32px 80px;
+        position: relative;
+        box-sizing: border-box;
+        font-family: 'Noto Sans JP', 'Times New Roman', serif;
+        line-height: 1.6;
+        color: #333;
+        background: white;
+      }
+
+      h1 {
+        font-size: 28px;
+        font-weight: 700;
+        text-align: center;
+        margin: 40px 0;
+        padding: 20px 0;
+        border-bottom: 3px solid #2c5aa0;
+        color: #2c5aa0;
+      }
+
+      h2 {
+        font-size: 22px;
+        font-weight: 600;
+        margin: 32px 0 16px 0;
+        padding: 12px 0 8px 0;
+        border-bottom: 2px solid #e0e0e0;
+        color: #2c5aa0;
+      }
+
+      h3 {
+        font-size: 18px;
+        font-weight: 500;
+        margin: 24px 0 12px 0;
+        color: #4a5568;
+      }
+
+      h4 {
+        font-size: 16px;
+        font-weight: 500;
+        margin: 20px 0 8px 0;
+        color: #2d3748;
+      }
+
+      p {
+        margin: 12px 0;
+        text-align: justify;
+      }
+
+      ul,
+      ol {
+        margin: 12px 0;
+        padding-left: 24px;
+      }
+
+      li {
+        margin: 6px 0;
+      }
+
+      .feature-box {
+        background: #f8f9fa;
+        border: 1px solid #e9ecef;
+        padding: 20px;
+        margin: 16px 0;
+        border-radius: 4px;
+      }
+
+      .highlight-box {
+        background: #fff3cd;
+        border: 1px solid #ffeaa7;
+        padding: 16px;
+        margin: 16px 0;
+        border-radius: 4px;
+      }
+
+      .warning-box {
+        background: #f8d7da;
+        border: 1px solid #f5c6cb;
+        padding: 16px;
+        margin: 16px 0;
+        border-radius: 4px;
+      }
+
+      .success-box {
+        background: #d4edda;
+        border: 1px solid #c3e6cb;
+        padding: 16px;
+        margin: 16px 0;
+        border-radius: 4px;
+      }
+
+      .info-box {
+        background: #d1ecf1;
+        border: 1px solid #bee5eb;
+        padding: 16px;
+        margin: 16px 0;
+        border-radius: 4px;
+      }
+
+      .code-block {
+        background: #f4f4f4;
+        border: 1px solid #ddd;
+        padding: 12px;
+        margin: 8px 0;
+        font-family: 'Courier New', monospace;
+        font-size: 14px;
+        border-radius: 4px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 16px 0;
+      }
+
+      th,
+      td {
+        border: 1px solid #ddd;
+        padding: 12px;
+        text-align: left;
+      }
+
+      th {
+        background: #f5f5f5;
+        font-weight: 600;
+      }
+
+      .text-center {
+        text-align: center;
+      }
+
+      .mt-large {
+        margin-top: 40px;
+      }
+
+      .emoji {
+        font-size: 1.2em;
+      }
+
+      .section-divider {
+        height: 2px;
+        background: linear-gradient(to right, #2c5aa0, transparent);
+        margin: 32px 0;
+      }
+
+      /* PDF改ページ調整 */
+      @media print {
+        .page-break-before {
+          page-break-before: always;
+        }
+
+        .page-break-after {
+          page-break-after: always;
+        }
+
+        .page-break-avoid {
+          page-break-inside: avoid;
+        }
+
+        h2 {
+          page-break-after: avoid;
+        }
+
+        h3,
+        h4 {
+          page-break-after: avoid;
+        }
+
+        .feature-box,
+        .highlight-box,
+        .warning-box,
+        .success-box,
+        .info-box {
+          page-break-inside: avoid;
+          margin: 16px 0 24px 0;
+        }
+
+        table {
+          page-break-inside: avoid;
+        }
+
+        ul,
+        ol {
+          page-break-inside: avoid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>アプリご利用方法と注意事項</h1>
+
+    <div class="warning-box">
+      <p><strong>以下は各機能の概要とご利用上の注意点です。ご使用前に必ずお読みください。</strong></p>
+      <p>本ツールはスマートフォンでもご利用いただけますが、PCでのご利用を推奨いたします。</p>
+      <p><strong>本ツールはユーザーご自身の利用を目的としています。同業による二次利用・転載は禁止します。</strong></p>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <h2><span class="emoji">💰</span> 「役員報酬シミュレーションシート」</h2>
+
+    <h3><span class="emoji">🖱️</span> 基本操作</h3>
+    <div class="info-box">
+      <ul>
+        <li>入力項目の内容が不明な場合は、<strong>「？」マーク</strong>にマウスカーソルを合わせると説明が表示されます</li>
+        <li>基準となる役員報酬を設定すると、<strong>前後5パターンのシミュレーション</strong>を自動実行します</li>
+      </ul>
+    </div>
+
+    <h3><span class="emoji">⚙️</span> 機能概要</h3>
+
+    <h4>シミュレーション結果</h4>
+    <div class="feature-box">
+      <p>複数パターンのうち、会社と個人の税額合計が最も少なくなるパターンを「最適案」として表示します。</p>
+      <p><strong>※ただし、税額が少ないことが必ずしも最適とは限りませんので、あくまで参考としてご利用ください。</strong>なお、税額合計に社会保険料は含まれておりません。また、実際の役員報酬決定には、資金繰りや将来の事業計画、社会保険料負担等も総合的に考慮することが重要です。</p>
+    </div>
+
+    <h4>基準額の詳細計算</h4>
+    <div class="feature-box">
+      <p>入力した役員報酬から算出される各種税金・社会保険料・手残り金額の計算過程を詳細に表示します。所得税、住民税、社会保険料それぞれの計算根拠を確認することができ、税務申告時の参考資料としてもご活用いただけます。</p>
+    </div>
+
+    <h4>手残り合計の比較</h4>
+    <div class="feature-box">
+      <p>複数パターンの「税引後手残り」について、以下3つの観点から棒グラフで視覚的に比較表示します。</p>
+      <ul>
+        <li>会社と個人の合計</li>
+        <li>会社のみ</li>
+        <li>個人のみ</li>
+      </ul>
+      <p>これにより、どのパターンが最も効率的かを一目で判断することが可能です。</p>
+    </div>
+
+    <h4>詳細データ</h4>
+    <div class="feature-box">
+      <p>複数パターンの簡易的な内訳を表示します。各項目の説明は欄外に記載されていますので、ご参照ください。数値の根拠や計算方法についてご不明な点がございましたら、顧問税理士にお尋ねください。</p>
+    </div>
+
+    <h3 class="page-break-before"><span class="emoji">⚠️</span> 注意事項</h3>
+    <div class="warning-box">
+      <ul>
+        <li>入力単位は円です</li>
+        <li>令和7年度税制改正を反映していますが、<strong>適用は令和7年度年末調整から</strong>となります</li>
+        <li>社会保険料は簡便計算として「年間給与合計 × 料率」で算出しています。実際は標準報酬月額の区分により、同一給与帯であれば同額となるため、シミュレーション結果と差異が生じる場合があります</li>
+        <li>法人税率は一律30％で計算していますが、実際には利益額や資本金等により変動します</li>
+        <li>配偶者控除、配偶者特別控除には対応しておりません</li>
+        <li>扶養控除は一般の扶養親族（16歳以上）を想定し、38万円控除で計算しています。特定扶養親族（19歳以上23歳未満）、特定親族特別控除（子の所得に応じて控除額が段階的に逓減する）や老人扶養親族（70歳以上）の割増控除には対応しておりません</li>
+        <li>上記の対応していない控除項目については、「その他控除」の項目に任意の金額を入力することが可能です</li>
+        <li>住民税についても、所得税と同じ38万円の扶養控除額で簡便的に計算しています（実際の住民税扶養控除額は33万円）</li>
+        <li>控除項目や端数処理等の関係で、実際の給与計算結果と異なる場合があります</li>
+        <li>本シミュレーションは<strong>令和7年8月時点の情報</strong>に基づいています。今後の法改正により計算方法が変更される可能性があります</li>
+      </ul>
+    </div>
+
+    <h2 class="page-break-before"><span class="emoji">📄</span> 「株主総会議事録テンプレート」</h2>
+
+    <div class="info-box">
+      <ul>
+        <li>初期状態で数字や文字が入力されていますので、<strong>貴社の実情に合わせて修正</strong>してご利用ください</li>
+        <li>賞与を支給しない場合は、<strong>「賞与に関する議案を含める」のチェックを外してください</strong></li>
+        <li>本テンプレートは役員報酬・役員賞与に関する議事録のひな形です。他の議案には対応しておりません</li>
+        <li>複数の役員設定が可能ですが、人数が多い場合は1ページ内に収まらない可能性があります。その際は書式を参考に、別途作成をお願いいたします</li>
+      </ul>
+    </div>
+
+    <h2><span class="emoji">✅</span> 「役員報酬決定のためのアクションプラン・チェックリスト」</h2>
+
+    <div class="info-box">
+      <ul>
+        <li>一般的に必要と考えられる項目を列挙していますが、<strong>すべての会社に必要というわけではありません</strong></li>
+        <li>進捗率を100％にする必要はなく、あくまで「漏れがないか確認するチェックリスト」としてご活用ください</li>
+        <li>内容は一般的なものです。<strong>最終的には必ず顧問税理士にご確認ください</strong></li>
+      </ul>
+    </div>
+
+    <h2 class="page-break-before"><span class="emoji">⚖️</span> 免責事項</h2>
+
+    <div class="warning-box">
+      <p>本アプリは、役員報酬等に関するシミュレーションおよび参考資料を提供するためのものであり、特定の状況に対する正確性や完全性を保証するものではありません。</p>
+      
+      <p>当職は、ユーザー様の個別事情を把握している立場にないため、本アプリをご利用した結果について一切の責任を負いかねます。</p>
+      
+      <p>本アプリの内容はあくまで参考情報としてご利用いただき、実際の役員報酬の決定や税務処理に際しては、<strong>必ず顧問税理士など専門家の確認を受けた上で最終判断を行ってください</strong>。</p>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <div
+      class="text-center mt-large"
+      style="padding: 32px 40px; background: #f8f9fa; margin: 40px -80px 0 -80px; border-top: 2px solid #e9ecef"
+    >
+      <p style="font-size: 18px; font-weight: 500; color: #2c5aa0; margin-bottom: 16px; text-align: center">
+        <span class="emoji">🏢</span> GS共同会計事務所　榎並　慶浩
+      </p>
+      <p style="font-style: italic; color: #666; text-align: center; max-width: 700px; margin: 0 auto">
+        本ツールが皆様の適切な役員報酬決定の一助となれば幸いです。<br />
+        税務に関するご質問やお困りごとがございましたら、<br />
+        お気軽に専門家にご相談ください。
+      </p>
+    </div>
+  </body>
+</html>
